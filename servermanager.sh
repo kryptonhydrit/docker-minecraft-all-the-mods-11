@@ -8,8 +8,8 @@ BLUE="\033[0;34m"
 NC="\033[0m"
 
 # Variables
-_SERVER_VERSION="0.16.0-beta"
-_SERVER_DOWNLOAD_PATH="9881/763"
+_SERVER_VERSION="0.17.0-beta"
+_SERVER_DOWNLOAD_PATH="10158/395"
 _SERVER_FILES="ServerFiles-${_SERVER_VERSION}.zip"
 
 echo -e "${BLUE}> [DEBUG] ATM11 - Server version: ${_SERVER_VERSION}${NC}"
